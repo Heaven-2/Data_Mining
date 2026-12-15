@@ -10,7 +10,6 @@ wheels/
 .venv
 
 # append to .gitignore (keep data and the database out of Git)
-data/
 *.duckdb
 *.duckdb.wal
 .vscode/
